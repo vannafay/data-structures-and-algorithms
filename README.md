@@ -1,71 +1,78 @@
-# Data Structures and Algorithms
+# 🌟 Data Structures and Algorithms
 
-A curated collection of Java programming projects completed while studying data structures and algorithms at Appalachian State University.
+A curated collection of Java projects completed while studying **data structures and algorithms** at Appalachian State University.
 
-These projects demonstrate the implementation and application of stacks, hash tables, binary search trees, heaps, recursion, backtracking, depth-first search, breadth-first search, and other foundational computer science concepts.
+This repository demonstrates foundational computer science concepts through practical implementations, including stacks, hash tables, binary search trees, recursion, backtracking, depth-first search, and breadth-first search.
 
-## Technologies and Concepts
+## 🛠️ Technologies and Concepts
+
+### Languages and Tools
 
 - Java
+- Git and GitHub
+- Command-line development
+- File input and output
+
+### Computer Science Concepts
+
 - Object-Oriented Programming
 - Data Structures and Algorithms
-- Recursion and Backtracking
+- Stacks and Queues
 - Hash Tables and Hash Maps
-- Stacks
 - Binary Search Trees
-- Binary Heaps
-- Graph and Grid Traversal
+- Binary Heaps and Priority Queues
+- Recursion and Backtracking
 - Breadth-First Search
 - Depth-First Search
-- File Input and Output
-- Algorithmic Problem Solving
+- Grid and Graph Traversal
+- Algorithmic Problem-Solving
 
-## Projects
+## 📚 Projects
 
-### Stack-Based Molecular Mass Calculator
+### 🧪 Stack-Based Molecular Mass Calculator
 
-**Location:** `stack-molecular-mass`
+📁 **Location:** `stack-molecular-mass`
 
 Uses a custom integer stack to process molecular formulas and calculate their molecular mass.
 
-**Key concepts:**
+#### Key Concepts
 
 - Stack implementation
 - Expression processing
 - Input parsing
 - Object-oriented programming
 
-**Source files:**
+#### Files
 
 - `IntStack.java`
 - `MolecularMass.java`
 
-### Spatial Hashing: Closest Pair
+### 📍 Spatial Hashing: Closest Pair
 
-**Location:** `spatial-hashing-closest-pair`
+📁 **Location:** `spatial-hashing-closest-pair`
 
 Processes a collection of points to solve a closest-pair problem using spatial organization techniques.
 
-**Key concepts:**
+#### Key Concepts
 
 - Spatial hashing
 - Coordinate processing
 - File input
 - Algorithm design
 
-**Source and data files:**
+#### Files
 
 - `Closest.java`
 - `points.txt`
 - `closest.txt`
 
-### Hash Table Spell Checker
+### 🔤 Hash Table Spell Checker
 
-**Location:** `hash-table-spell-checker`
+📁 **Location:** `hash-table-spell-checker`
 
 Implements a string set and uses it to identify spelling errors with a dictionary-based spell checker.
 
-**Key concepts:**
+#### Key Concepts
 
 - Hash tables
 - String processing
@@ -73,19 +80,19 @@ Implements a string set and uses it to identify spelling errors with a dictionar
 - File input
 - Dictionary lookup
 
-**Source and data files:**
+#### Files
 
 - `StringSet.java`
 - `SpellChecker.java`
 - `dictionary.txt`
 
-### Binary Search Tree Runway Reservation System
+### ✈️ Binary Search Tree Runway Reservation System
 
-**Location:** `binary-search-tree-runway`
+📁 **Location:** `binary-search-tree-runway`
 
 Uses a binary search tree to manage flight requests and determine whether requested runway reservation times can be accepted.
 
-**Key concepts:**
+#### Key Concepts
 
 - Binary search trees
 - Nodes and tree traversal
@@ -93,69 +100,70 @@ Uses a binary search tree to manage flight requests and determine whether reques
 - Object-oriented design
 - File-based test cases
 
-**Source files:**
+#### Files
 
 - `BST.java`
 - `Node.java`
 - `Flight.java`
 - `RunwayReservation.java`
+- Input and expected-output test files
 
-### Binary Heap Online Median
+### 📊 Binary Heap Online Median
 
-**Location:** `binary-heap-online-median`
+📁 **Location:** `binary-heap-online-median`
 
 Contains test cases associated with an online median problem based on binary-heap operations.
 
-> The original Java source code is not currently included in this repository. The available input and expected-output files are preserved for reference.
+> **Note:** The original Java source code is not currently included. The available input and expected-output files are preserved for reference.
 
-**Key concepts:**
+#### Key Concepts
 
 - Binary heaps
 - Priority queues
 - Online algorithms
 - Median calculation
 
-### Collatz Sequence
+### 🔢 Collatz Sequence
 
-**Location:** `recursion/collatz`
+📁 **Location:** `recursion/collatz`
 
 Uses recursion and memoization to calculate Collatz sequence lengths and find the number with the greatest Collatz length within a specified range.
 
-**Key concepts:**
+#### Key Concepts
 
 - Recursion
 - Memoization
 - Hash maps
 - Range processing
 
-**Source file:**
+#### File
 
 - `Collatz.java`
 
-### N-Queens
+### ♛ N-Queens
 
-**Location:** `recursion/n-queens`
+📁 **Location:** `recursion/n-queens`
 
 Uses recursive backtracking to count valid arrangements of queens on an N-by-N chessboard.
 
-**Key concepts:**
+#### Key Concepts
 
 - Recursion
 - Backtracking
 - Constraint checking
 - Combinatorial search
 
-**Source file:**
+#### File
 
 - `NQueens.java`
 
-### Island Counter
+### 🏝️ Island Counter
 
-**Location:** `graph-traversal-islands`
+📁 **Location:** `graph-traversal-islands`
 
 Counts connected islands in a two-dimensional map using recursive depth-first search. Connections are checked horizontally, vertically, and diagonally.
 
-**Key concepts:**
+#### Key Concepts
 
 - Depth-first search
 - Grid traversal
@@ -163,52 +171,52 @@ Counts connected islands in a two-dimensional map using recursive depth-first se
 - Visited-state tracking
 - File input
 
-**Source and data files:**
+#### Files
 
 - `Islands.java`
 - `map-sample.txt`
 
-### Building Permit Cost
+### 🏗️ Building Permit Cost
 
-**Location:** `binary-search-tree-permit-cost`
+📁 **Location:** `binary-search-tree-permit-cost`
 
 Uses a binary search tree and predecessor searches to calculate permit costs from existing and requested building heights.
 
-**Key concepts:**
+#### Key Concepts
 
 - Binary search trees
 - Recursive insertion
 - Predecessor search
 - Sequential data processing
 
-**Source file:**
+#### File
 
 - `Heights.java`
 
-### Water Jugs
+### 🪣 Water Jugs
 
-**Location:** `graph-search/water-jugs`
+📁 **Location:** `graph-search/water-jugs`
 
 Searches through possible water-jug states to determine whether a target amount can be measured.
 
-**Key concepts:**
+#### Key Concepts
 
 - Depth-first search
 - State-space exploration
 - Recursion
 - Visited-state tracking
 
-**Source file:**
+#### File
 
 - `Jugs.java`
 
-### Word Ladder
+### 🪜 Word Ladder
 
-**Location:** `graph-search/word-ladder`
+📁 **Location:** `graph-search/word-ladder`
 
 Uses breadth-first search to find a sequence connecting two four-letter words. Each step changes one character and must produce another valid dictionary word.
 
-**Key concepts:**
+#### Key Concepts
 
 - Breadth-first search
 - Queues
@@ -216,12 +224,12 @@ Uses breadth-first search to find a sequence connecting two four-letter words. E
 - Predecessor tracking
 - Path reconstruction
 
-**Source and data files:**
+#### Files
 
 - `WordLadder.java`
 - `dictionary4.txt`
 
-## Repository Structure
+## 🗂️ Repository Structure
 
 ```text
 data-structures-and-algorithms/
@@ -238,3 +246,48 @@ data-structures-and-algorithms/
 └── graph-search/
     ├── water-jugs/
     └── word-ladder/
+```
+
+Java source files retain their original `student` package declaration and are generally stored in each project's `src/student` directory.
+
+Supporting inputs, expected outputs, dictionaries, and sample maps are stored in `data` or `tests` directories.
+
+## ▶️ Running a Project
+
+Each project is independent. Navigate to the individual project directory before compiling it.
+
+For example, to compile and run the Collatz project:
+
+```bash
+javac -d out src/student/Collatz.java
+java -cp out student.Collatz
+```
+
+Some projects require input files or command-line arguments.
+
+For example, `WordLadder` expects the dictionary path as its first argument:
+
+```bash
+javac -d out src/student/WordLadder.java
+java -cp out student.WordLadder data/dictionary4.txt
+```
+
+Exact execution requirements may vary by project.
+
+## 🎓 Academic Attribution
+
+These projects were completed by **Savannah Heafner** as part of data structures and algorithms coursework at Appalachian State University.
+
+This repository is intended to document personal learning, programming experience, and completed implementations. Assignment instructions and course-provided PDFs are intentionally excluded.
+
+Supporting files may include course-provided input data, dictionaries, or test cases where required to demonstrate the programs.
+
+Where a project involved collaboration or starter code, the original attribution should be retained in that project's documentation and source files.
+
+## 👩‍💻 Author
+
+**Savannah Heafner**  
+B.S. Computer Science  
+Appalachian State University  
+
+🔗 [GitHub Profile](https://github.com/vannafay)
