@@ -35,15 +35,7 @@ This repository demonstrates foundational computer science concepts through prac
 
 Uses a custom integer stack to process molecular formulas and calculate their molecular mass.
 
-#### Key Concepts
-
-- Stack implementation
-- Expression processing
-- Input parsing
-- Object-oriented programming
-
 #### Files
-
 - `IntStack.java`
 - `MolecularMass.java`
 
@@ -53,15 +45,7 @@ Uses a custom integer stack to process molecular formulas and calculate their mo
 
 Processes a collection of points to solve a closest-pair problem using spatial organization techniques.
 
-#### Key Concepts
-
-- Spatial hashing
-- Coordinate processing
-- File input
-- Algorithm design
-
 #### Files
-
 - `Closest.java`
 - `points.txt`
 - `closest.txt`
@@ -72,16 +56,7 @@ Processes a collection of points to solve a closest-pair problem using spatial o
 
 Implements a string set and uses it to identify spelling errors with a dictionary-based spell checker.
 
-#### Key Concepts
-
-- Hash tables
-- String processing
-- Set operations
-- File input
-- Dictionary lookup
-
 #### Files
-
 - `StringSet.java`
 - `SpellChecker.java`
 - `dictionary.txt`
@@ -92,16 +67,7 @@ Implements a string set and uses it to identify spelling errors with a dictionar
 
 Uses a binary search tree to manage flight requests and determine whether requested runway reservation times can be accepted.
 
-#### Key Concepts
-
-- Binary search trees
-- Nodes and tree traversal
-- Searching and insertion
-- Object-oriented design
-- File-based test cases
-
 #### Files
-
 - `BST.java`
 - `Node.java`
 - `Flight.java`
@@ -114,14 +80,9 @@ Uses a binary search tree to manage flight requests and determine whether reques
 
 Contains test cases associated with an online median problem based on binary-heap operations.
 
-> **Note:** The original Java source code is not currently included. The available input and expected-output files are preserved for reference.
-
-#### Key Concepts
-
-- Binary heaps
-- Priority queues
-- Online algorithms
-- Median calculation
+#### Files
+- `BinaryHeap.java`
+- `MedianFinder.java`
 
 ### 🔢 Collatz Sequence
 
@@ -129,15 +90,7 @@ Contains test cases associated with an online median problem based on binary-hea
 
 Uses recursion and memoization to calculate Collatz sequence lengths and find the number with the greatest Collatz length within a specified range.
 
-#### Key Concepts
-
-- Recursion
-- Memoization
-- Hash maps
-- Range processing
-
 #### File
-
 - `Collatz.java`
 
 ### ♛ N-Queens
@@ -146,15 +99,7 @@ Uses recursion and memoization to calculate Collatz sequence lengths and find th
 
 Uses recursive backtracking to count valid arrangements of queens on an N-by-N chessboard.
 
-#### Key Concepts
-
-- Recursion
-- Backtracking
-- Constraint checking
-- Combinatorial search
-
 #### File
-
 - `NQueens.java`
 
 ### 🏝️ Island Counter
@@ -163,16 +108,7 @@ Uses recursive backtracking to count valid arrangements of queens on an N-by-N c
 
 Counts connected islands in a two-dimensional map using recursive depth-first search. Connections are checked horizontally, vertically, and diagonally.
 
-#### Key Concepts
-
-- Depth-first search
-- Grid traversal
-- Recursion
-- Visited-state tracking
-- File input
-
 #### Files
-
 - `Islands.java`
 - `map-sample.txt`
 
@@ -182,15 +118,7 @@ Counts connected islands in a two-dimensional map using recursive depth-first se
 
 Uses a binary search tree and predecessor searches to calculate permit costs from existing and requested building heights.
 
-#### Key Concepts
-
-- Binary search trees
-- Recursive insertion
-- Predecessor search
-- Sequential data processing
-
 #### File
-
 - `Heights.java`
 
 ### 🪣 Water Jugs
@@ -199,15 +127,7 @@ Uses a binary search tree and predecessor searches to calculate permit costs fro
 
 Searches through possible water-jug states to determine whether a target amount can be measured.
 
-#### Key Concepts
-
-- Depth-first search
-- State-space exploration
-- Recursion
-- Visited-state tracking
-
 #### File
-
 - `Jugs.java`
 
 ### 🪜 Word Ladder
@@ -216,37 +136,10 @@ Searches through possible water-jug states to determine whether a target amount 
 
 Uses breadth-first search to find a sequence connecting two four-letter words. Each step changes one character and must produce another valid dictionary word.
 
-#### Key Concepts
-
-- Breadth-first search
-- Queues
-- Hash maps
-- Predecessor tracking
-- Path reconstruction
-
 #### Files
-
 - `WordLadder.java`
 - `dictionary4.txt`
 
-## 🗂️ Repository Structure
-
-```text
-data-structures-and-algorithms/
-├── stack-molecular-mass/
-├── spatial-hashing-closest-pair/
-├── hash-table-spell-checker/
-├── binary-search-tree-runway/
-├── binary-heap-online-median/
-├── binary-search-tree-permit-cost/
-├── recursion/
-│   ├── collatz/
-│   └── n-queens/
-├── graph-traversal-islands/
-└── graph-search/
-    ├── water-jugs/
-    └── word-ladder/
-```
 
 Java source files retain their original `student` package declaration and are generally stored in each project's `src/student` directory.
 
